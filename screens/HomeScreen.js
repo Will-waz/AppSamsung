@@ -1,6 +1,7 @@
 import { View, Text, Image, ScrollView, StyleSheet } from 'react-native';
+
 // Componentes básicos do React Native:
-// - View: container para outros componentes (como div no HTML)
+// - View: container para outros componentes
 // - Text: exibe textos
 // - Image: exibe imagens
 // - ScrollView: permite rolagem do conteúdo
@@ -12,7 +13,7 @@ const HomeScreen = () => {
     <ScrollView style={styles.container}>
 
       <Image
-        source={require('../assets/images/banner.png')}
+        source={require('../assets/images/banner.jpg')}
         style={styles.banner}
         resizeMode="cover"
       />
@@ -20,23 +21,22 @@ const HomeScreen = () => {
 
       <View style={styles.content}>
         {/* Container para o conteúdo textual */}
-        <Text style={styles.title}>Bem-Vindo ao Site Oficial Nike, Inc.</Text>
+        <Text style={styles.title}>Bem-Vindo à Loja Oficial Samsung</Text>
         {/* Texto com estilo de título */}
         <Text style={styles.text}>
-          Desafie seus limites todos os dias, Não é sobre ser melhor que os
-          outros, é sobre ser melhor do que quem você foi ontem. A cada passo, a
-          cada gota de suor, você prova que é capaz de ir além. Vista o foco,
-          calce a atitude e conquiste o que antes parecia impossível. O seu
-          momento é agora. o seu momento é Nike.
+          A Samsung é líder mundial em tecnologia e inovação, trazendo
+          smartphones, tablets, wearables e eletrônicos que transformam
+          a sua rotina. Do design moderno ao desempenho de ponta, cada
+          produto é pensado para conectar você ao futuro.
         </Text>
       </View>
       <View style={styles.content}>
-        <Text style={styles.title}>Explore os novos lançamentos.</Text>
+        <Text style={styles.title}>Descubra os novos lançamentos</Text>
 
         <Text style={styles.text}>
-          Os lançamentos mais ousados já chegaram — design, inovação e
-          performance em cada detalhe. Clique em Produtos, explore e encontre o
-          que combina com a sua próxima conquista.
+          Conheça o Galaxy S24 Ultra, o Galaxy Z Fold 6 e toda a linha de
+          dispositivos inteligentes Samsung. Clique em Produtos e explore
+          tudo o que a inovação pode oferecer para o seu dia a dia.
         </Text>
       </View>
     </ScrollView>
@@ -60,26 +60,21 @@ const styles = StyleSheet.create({
   title: {
     fontSize: 20, // Tamanho grande
     fontWeight: 'bold', // Deixa o texto em negrito
-    color: '#111', // Cor do texto (quase preto)
+    color: '#1428A0', // Azul oficial Samsung
     textTransform: 'uppercase', // Transforma todas as letras em maiúsculas
     letterSpacing: 2, // Espaçamento entre as letras
     textAlign: 'center', // Centraliza o texto dentro da caixa dele
-    textShadowColor: 'rgba(0, 0, 0, 0.2)', // Sombra no texto para dar destaque
-    textShadowOffset: { width: 2, height: 2 }, // Posição da sombra (horizontal e vertical)
+    textShadowColor: 'rgba(0, 0, 0, 0.2)', // Sombra no texto
+    textShadowOffset: { width: 2, height: 2 }, // Posição da sombra
     textShadowRadius: 5, // Suavidade da sombra
     marginTop: 15,
   },
   text: {
-    color: '#111', // Cor do texto (quase preto)
-    textShadowColor: 'rgba(0, 0, 0.2)', // Sombra no texto para dar destaque
-    textShadowOffset: { width: 2, height: 2 }, // Posição da sombra (horizontal e vertical)
-    textShadowRadius: 5, // Suavidade da sombra
-    textAlign: 'justify', // justificando o texto
+    color: '#111', // Cor do texto
+    textAlign: 'justify', // Justificando o texto
     marginTop: 15, // afastando do que está acima
-    padding: 10, // afastando da borda esquerda
+    padding: 10, // afastando da borda
   },
-
-  // ... outros estilos
 });
 
 export default HomeScreen;
